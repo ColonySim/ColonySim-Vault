@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "path:\"20 Словарь проекта\" OR path:\"21 Проектирование движка\"  ",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": false,
@@ -8,58 +8,37 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
-      "query": "path:\"04 База знаний\"  ",
+      "query": "path:\"20 Словарь проекта\"  ",
       "color": {
         "a": 1,
-        "rgb": 11657298
+        "rgb": 14701138
       }
     },
     {
-      "query": "path:\"02 Корректура\"  ",
+      "query": "path:\"21 Проектирование движка/1 Первый пуш\"  ",
       "color": {
         "a": 1,
-        "rgb": 0
+        "rgb": 1984881
       }
     },
     {
-      "query": "path:\"01 Сырьё\"  ",
+      "query": "path:\"21 Проектирование движка/2 Второй пуш\"  ",
       "color": {
         "a": 1,
-        "rgb": 0
-      }
-    },
-    {
-      "query": "path:\"03 Структура\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 0
-      }
-    },
-    {
-      "query": "path:копия  ",
-      "color": {
-        "a": 1,
-        "rgb": 0
-      }
-    },
-    {
-      "query": "path:\"90 Служебное\"  ",
-      "color": {
-        "a": 1,
-        "rgb": 0
+        "rgb": 10271479
       }
     }
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": 0,
+  "textFadeMultiplier": -1.9,
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
-  "collapse-forces": true,
-  "centerStrength": 0.518713248970312,
-  "repelStrength": 10,
+  "collapse-forces": false,
+  "centerStrength": 0.275707317073171,
+  "repelStrength": 9.29088868482808,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.3628873693012128,
+  "scale": 0.5087618855792656,
   "close": false
 }
